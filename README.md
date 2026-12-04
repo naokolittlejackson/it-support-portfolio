@@ -22,15 +22,18 @@ My objective is to develop and demonstrate the technical competencies required f
 
 | Metric | Total |
 |---|---:|
-| Tickets completed | 1 |
-| Tickets resolved | 1 |
-| High-priority incidents resolved | 1 |
+| Tickets completed | 2 |
+| Tickets resolved | 2 |
+| High-priority tickets resolved | 1 |
+| Low-priority tickets resolved | 1 |
+| Simulator points earned | 38 |
 
 ## Incident Log
 
 | Ticket ID | Issue | Category | Priority | Status |
 |---|---|---|---|---|
-| [INC0012855](tickets/identity-and-access-management/INC0012855-expired-password.md) | Expired password preventing login | Identity and Access Management | High | Resolved |
+| [INC0012855](tickets/identity-and-access-management/INC0012855-expired-password.md) | Expired password preventing login | IAM | High | Resolved |
+| [INC0012861](tickets/identity-and-access-management/INC0012861-legal-name-change.md) | Legal name change and email alias configuration | IAM | Low | Resolved |
 
 ## Troubleshooting Methodology
 
