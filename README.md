@@ -17,16 +17,23 @@ My objective is to develop and demonstrate the technical competencies required f
 - Technical documentation
 - End-user communication
 - Business impact assessment
+- Hardware diagnostics and troubleshooting
+- Endpoint deployment and provisioning
+- Operating system imaging
+- IT asset management
+- Critical incident management
+- Business continuity and service restoration
 
 ## Portfolio Progress
 
 | Metric | Total |
 |---|---:|
-| Tickets completed | 2 |
-| Tickets resolved | 2 |
+| Tickets completed | 3 |
+| Tickets resolved | 3 |
+| Critical-priority tickets resolved | 1 |
 | High-priority tickets resolved | 1 |
 | Low-priority tickets resolved | 1 |
-| Simulator points earned | 38 |
+| Simulator points earned | 72 |
 
 ## Incident Log
 
@@ -34,6 +41,7 @@ My objective is to develop and demonstrate the technical competencies required f
 |---|---|---|---|---|
 | [INC0012855](tickets/identity-and-access-management/INC0012855-expired-password.md) | Expired password preventing login | IAM | High | Resolved |
 | [INC0012861](tickets/identity-and-access-management/INC0012861-legal-name-change.md) | Legal name change and email alias configuration | IAM | Low | Resolved |
+| [INC0012871](tickets/hardware/INC0012871-desktop-power-failure.md) | Desktop power failure and endpoint replacement | Hardware | Critical | Resolved |
 
 ## Troubleshooting Methodology
 
